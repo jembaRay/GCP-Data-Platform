@@ -195,15 +195,6 @@ Delivered analytics-ready datasets
 
 Implemented fault-tolerant streaming
 
-📬 Contact
-
-Ruthvik Kumar Yadav Maram
-📍 Schaumburg, IL
-📧 ruthvikyadav930@gmail.com
-
-🔗 LinkedIn: https://www.linkedin.com/in/ruthvikyadav/
-
-🔗 GitHub: https://github.com/Ruthvikyadavm
 
 ✅ IMPORTANT
 
